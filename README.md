@@ -14,7 +14,7 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [atrex-kernel-agent](https://github.com/alibaba/atrex-kernel-agent) - End-to-end agent for GPU kernel implementation, analysis, profiling, and profile-driven iterative optimization.
 - [GEAK](https://github.com/AMD-AGI/GEAK) - GEAK: Generating Efficient AI-centric Kernels, an agent framework for Triton kernels on AMD GPUs.
-- [kda](https://github.com/NVlabs/kda) - Kernel Design Agents (KDA), an agent-centric workflow for writing high-performance CUDA kernels.
+- [KDA](https://github.com/NVlabs/kda) - Kernel Design Agents (KDA) is a agent-centric workflow to write high-performance CUDA Kernels.
 - [KernelAgent](https://github.com/meta-pytorch/KernelAgent) - Autonomous GPU kernel generation and optimization via deep agents.
 - [openevolve](https://github.com/algorithmicsuperintelligence/openevolve) - Open-source AlphaEvolve implementation, used for evolutionary kernel search.
 
